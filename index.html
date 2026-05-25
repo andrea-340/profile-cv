@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andrea Altomare | Curriculum Digitale</title>
+    <meta
+      name="description"
+      content="Curriculum digitale di Andrea Altomare, Junior Full Stack Developer con formazione in Grafica e Comunicazione."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="topbar">
+          <div class="container topbar-inner">
+            <p>Curriculum digitale e presentazione professionale</p>
+            <a class="topbar-link" href="curriculum-vitae.pdf" download
+              >Scarica il CV</a
+            >
+          </div>
+        </div>
+
+        <nav class="navbar" id="navbar">
+          <div class="container nav-container">
+            <a class="brand" href="#home" aria-label="Vai alla home">
+              <span class="brand-mark">AA</span>
+              <span class="brand-copy">
+                <strong>Andrea Altomare</strong>
+                <small>Junior Full Stack Developer</small>
+              </span>
+            </a>
+
+            <button
+              class="nav-toggle"
+              id="nav-toggle"
+              type="button"
+              aria-label="Apri il menu di navigazione"
+              aria-expanded="false"
+              aria-controls="nav-menu"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+
+            <div class="nav-panel" id="nav-menu">
+              <a href="#home" class="nav-link active">Home</a>
+              <a href="#profile" class="nav-link">Profilo</a>
+              <a href="#skills" class="nav-link">Competenze</a>
+              <a href="#journey" class="nav-link">Percorso</a>
+              <a href="#contact" class="nav-link">Contatti</a>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="section hero" id="home">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Dalla grafica al web</p>
+              <h1>
+                Dalla grafica al web, con la stessa cura che metto nei dettagli.
+              </h1>
+              <p class="hero-role">
+                Sto costruendo il mio profilo da Junior Full Stack Developer,
+                senza perdere il mio modo di guardare i progetti.
+              </p>
+              <p class="hero-description">
+                Sto costruendo il mio percorso professionale nello sviluppo web,
+                con l'obiettivo di entrare in un team, contribuire con metodo e
+                crescere lavorando su progetti concreti tra front-end, back-end
+                e comunicazione digitale.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Parliamone</a>
+                <a
+                  href="curriculum-vitae.pdf"
+                  class="btn btn-secondary"
+                  download
+                  >Scarica il CV</a
+                >
+              </div>
+
+              <div class="social-quick-links">
+                <a
+                  class="chip chip-link social-link-chip"
+                  href="https://github.com/andrea-340"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="social-logo" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M12 .297C5.373.297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.339.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.807 1.304 3.493.997.107-.775.418-1.305.76-1.605-2.665-.3-5.468-1.332-5.468-5.93 0-1.31.47-2.38 1.236-3.22-.123-.303-.535-1.524.118-3.176 0 0 1.008-.322 3.301 1.23A11.53 11.53 0 0112 6.844c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.769.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.479 5.92.43.372.823 1.103.823 2.222 0 1.606-.014 2.896-.014 3.286 0 .319.216.694.825.576C20.565 22.092 24 17.592 24 12.297 24 5.67 18.627.297 12 .297Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>GitHub</span>
+                </a>
+                <a
+                  class="chip chip-link social-link-chip"
+                  href="https://www.linkedin.com/in/andrea-altomare-a76b13280/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="social-logo" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M20.447 20.452H16.89v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.346V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.271 2.37 4.271 5.455v6.286ZM5.337 7.433a2.063 2.063 0 1 1 0-4.126 2.063 2.063 0 0 1 0 4.126Zm1.782 13.019H3.555V9h3.564v11.452ZM22.225 0H1.771C.792 0 0 .771 0 1.723v20.554C0 23.229.792 24 1.771 24h20.451C23.2 24 24 23.229 24 22.277V1.723C24 .771 23.2 0 22.222 0h.003Z"
+                      />
+                    </svg>
+                  </span>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+
+              <div class="hero-metrics">
+                <article class="metric-card reveal">
+                  <span class="metric-value">
+                    <span class="stat-number" data-target="100">0</span
+                    ><span class="metric-suffix">/100</span>
+                  </span>
+                  <span class="metric-label"
+                    >Diploma in Grafica e Comunicazione</span
+                  >
+                </article>
+
+                <article class="metric-card reveal">
+                  <span class="metric-value">
+                    <span class="stat-number" data-target="2">0</span
+                    ><span class="metric-suffix">+</span>
+                  </span>
+                  <span class="metric-label"
+                    >Anni di percorso specialistico</span
+                  >
+                </article>
+
+                <article class="metric-card reveal">
+                  <span class="metric-value">
+                    <span class="stat-number" data-target="9">0</span
+                    ><span class="metric-suffix"></span>
+                  </span>
+                  <span class="metric-label"
+                    >Progetti ufficiali completati</span
+                  >
+                </article>
+
+                <article class="metric-card reveal">
+                  <span class="metric-value">
+                    <span class="stat-number" data-target="4">0</span
+                    ><span class="metric-suffix"></span>
+                  </span>
+                  <span class="metric-label">Aree di competenza integrate</span>
+                </article>
+              </div>
+            </div>
+
+            <aside class="hero-panel reveal">
+              <div class="profile-portrait">
+                <img src="./img.png" alt="Ritratto di Andrea Altomare" />
+              </div>
+              <p class="panel-label">In poche parole</p>
+              <h2>
+                Nel web non porto solo codice: porto anche occhio, ordine e
+                voglia di fare bene.
+              </h2>
+              <p>
+                Il mio percorso nasce dalla comunicazione visiva e si sviluppa
+                nel web, con un interesse concreto per front-end, back-end,
+                strumenti AI e qualità dell'esperienza utente.
+              </p>
+
+              <div class="panel-list">
+                <div class="panel-item">
+                  <strong>Front-end</strong>
+                  <span>HTML, CSS, JavaScript, TypeScript e React.</span>
+                </div>
+                <div class="panel-item">
+                  <strong>Back-end</strong>
+                  <span>Fondamenti PHP, Java e basi di database MySQL.</span>
+                </div>
+                <div class="panel-item">
+                  <strong>Design</strong>
+                  <span
+                    >Grafica, comunicazione visiva e attenzione alla
+                    presentazione.</span
+                  >
+                </div>
+                <div class="panel-item">
+                  <strong>AI &amp; strumenti</strong>
+                  <span
+                    >Approccio pratico all'integrazione AI nei flussi di
+                    lavoro.</span
+                  >
+                </div>
+              </div>
+
+              <div class="availability-card">
+                <span class="availability-dot"></span>
+                <p>
+                  Disponibile per opportunità junior, stage e collaborazioni in
+                  ambito web.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section profile" id="profile">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Il mio percorso</p>
+              <h2>
+                Non ho scelto tra creatività e logica: ho deciso di farle
+                lavorare insieme.
+              </h2>
+            </div>
+
+            <div class="profile-grid">
+              <article class="surface-card profile-story reveal">
+                <p>
+                  Dopo il diploma in <strong>Grafica e Comunicazione</strong>,
+                  conseguito con <strong>100/100</strong>, ho scelto di
+                  orientare il mio percorso verso lo sviluppo software
+                  attraverso una formazione pratica in
+                  <strong>Full Stack Development e AI</strong>.
+                </p>
+                <p>
+                  Questo mi permette oggi di presentarmi con un profilo ibrido:
+                  tecnico quanto basta per contribuire a un progetto web, ma
+                  anche attento alla forma, alla chiarezza dei contenuti e alla
+                  qualità della comunicazione digitale.
+                </p>
+                <p>
+                  Cerco un ambiente in cui mettere a terra ciò che ho studiato,
+                  continuare a imparare e portare un contributo serio, costante
+                  e concreto.
+                </p>
+              </article>
+
+              <div class="profile-highlights">
+                <article class="surface-card info-card reveal">
+                  <p class="card-kicker">Da dove parto</p>
+                  <h3>Prima l'occhio, poi il codice</h3>
+                  <p>
+                    Ho costruito il mio percorso partendo dal design e
+                    ampliandolo verso lo sviluppo front-end, il back-end e i
+                    database.
+                  </p>
+                </article>
+
+                <article class="surface-card info-card reveal">
+                  <p class="card-kicker">Come ragiono</p>
+                  <h3>Mi piace quando tutto ha un senso</h3>
+                  <p>
+                    Quando progetto o sviluppo, punto a soluzioni comprensibili,
+                    coerenti e ben presentate, senza sacrificare ordine e
+                    leggibilità.
+                  </p>
+                </article>
+
+                <article class="surface-card info-card reveal">
+                  <p class="card-kicker">Cosa cerco</p>
+                  <h3>Un team in cui imparare facendo</h3>
+                  <p>
+                    Voglio iniziare un percorso professionale in ambito IT
+                    contribuendo con impegno, affidabilità e disponibilità a
+                    apprendere.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section surface" id="skills">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Cosa so fare</p>
+              <h2>
+                Le competenze con cui oggi posso essere utile davvero, senza
+                vendermi per quello che non sono.
+              </h2>
+            </div>
+
+            <div class="expertise-grid">
+              <article class="surface-card expertise-card reveal">
+                <p class="card-kicker">01</p>
+                <h3>Interfacce chiare, responsive e curate</h3>
+                <p>
+                  Realizzazione di interfacce web responsive, ordinate e
+                  orientate a una buona esperienza utente.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">HTML</span>
+                  <span class="chip">CSS</span>
+                  <span class="chip">JavaScript</span>
+                  <span class="chip">TypeScript</span>
+                  <span class="chip">React</span>
+                </div>
+              </article>
+
+              <article class="surface-card expertise-card reveal">
+                <p class="card-kicker">02</p>
+                <h3>Logica, dati e basi solide</h3>
+                <p>
+                  Basi solide per lavorare con la logica applicativa, la
+                  gestione dei dati e lo sviluppo di progetti full stack.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">PHP</span>
+                  <span class="chip">Java</span>
+                  <span class="chip">MySQL</span>
+                </div>
+              </article>
+
+              <article class="surface-card expertise-card reveal">
+                <p class="card-kicker">03</p>
+                <h3>Un occhio grafico che resta utile</h3>
+                <p>
+                  Sensibilità grafica e capacità di presentare contenuti e
+                  interfacce in modo più chiaro, coerente e professionale.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Illustrator</span>
+                  <span class="chip">Photoshop</span>
+                  <span class="chip">InDesign</span>
+                  <span class="chip">Design visivo</span>
+                </div>
+              </article>
+
+              <article class="surface-card expertise-card reveal">
+                <p class="card-kicker">04</p>
+                <h3>Strumenti e AI usati con criterio</h3>
+                <p>
+                  Interesse concreto per l'uso di AI, Git e strumenti di
+                  lavoro utili a velocizzare progettazione, sviluppo e
+                  iterazione.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Git</span>
+                  <span class="chip">Integrazione AI</span>
+                  <span class="chip">Workflow web</span>
+                </div>
+              </article>
+            </div>
+
+            <div class="skills-layout">
+              <article class="surface-card reveal">
+                <h3>Tecnologie che sto usando davvero</h3>
+
+                <div class="skill-group">
+                  <span class="skill-group-label">Sviluppo web</span>
+                  <div class="chip-row">
+                    <span class="chip chip-quiet">HTML</span>
+                    <span class="chip chip-quiet">CSS</span>
+                    <span class="chip chip-quiet">JavaScript</span>
+                    <span class="chip chip-quiet">TypeScript</span>
+                    <span class="chip chip-quiet">React</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <span class="skill-group-label">Back-end e dati</span>
+                  <div class="chip-row">
+                    <span class="chip chip-quiet">PHP</span>
+                    <span class="chip chip-quiet">Java</span>
+                    <span class="chip chip-quiet">MySQL</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <span class="skill-group-label">Design</span>
+                  <div class="chip-row">
+                    <span class="chip chip-quiet">Adobe Illustrator</span>
+                    <span class="chip chip-quiet">Adobe Photoshop</span>
+                    <span class="chip chip-quiet">Adobe InDesign</span>
+                    <span class="chip chip-quiet">Comunicazione visiva</span>
+                  </div>
+                </div>
+
+                <div class="skill-group">
+                  <span class="skill-group-label">Metodo di lavoro</span>
+                  <div class="chip-row">
+                    <span class="chip chip-quiet">Problem solving</span>
+                    <span class="chip chip-quiet">Teamwork</span>
+                    <span class="chip chip-quiet">Organizzazione</span>
+                    <span class="chip chip-quiet">Apprendimento continuo</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="surface-card reveal">
+                <h3>Dove oggi mi sento più sicuro</h3>
+
+                <div class="progress-list">
+                  <div class="progress-item" data-level="85">
+                    <div class="progress-meta">
+                      <span>HTML &amp; CSS</span>
+                      <span>85%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar"></div>
+                    </div>
+                  </div>
+
+                  <div class="progress-item" data-level="75">
+                    <div class="progress-meta">
+                      <span>JavaScript &amp; TypeScript</span>
+                      <span>75%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar"></div>
+                    </div>
+                  </div>
+
+                  <div class="progress-item" data-level="75">
+                    <div class="progress-meta">
+                      <span>React</span>
+                      <span>75%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar"></div>
+                    </div>
+                  </div>
+
+                  <div class="progress-item" data-level="65">
+                    <div class="progress-meta">
+                      <span>PHP &amp; MySQL</span>
+                      <span>65%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar"></div>
+                    </div>
+                  </div>
+
+                  <div class="progress-item" data-level="80">
+                    <div class="progress-meta">
+                      <span>Grafica e presentazione</span>
+                      <span>80%</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-bar"></div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section journey" id="journey">
+          <div class="container journey-grid">
+            <div>
+              <div class="section-heading reveal">
+                <p class="eyebrow">Come ci sono arrivato</p>
+                <h2>
+                  Il mio percorso parte dalla comunicazione visiva e oggi si
+                  orienta con decisione verso lo sviluppo web.
+                </h2>
+              </div>
+
+              <div class="timeline">
+                <article class="timeline-item reveal">
+                  <span class="timeline-date">Gen 2024 - Feb 2026</span>
+                  <h3>start2impact University</h3>
+                  <p class="timeline-role">
+                    Percorso intensivo in Full Stack Development &amp; AI
+                  </p>
+                  <p>
+                    Formazione pratica su sviluppo front-end, back-end,
+                    database e integrazione di strumenti AI nel flusso di
+                    sviluppo, con <strong>9 progetti ufficiali</strong>
+                    portati a termine durante il percorso.
+                  </p>
+                  <div class="timeline-actions">
+                    <a
+                      href="attestato-master-andrea-altomare.pdf"
+                      class="btn btn-secondary btn-small"
+                      download
+                    >
+                      Scarica l'attestato
+                    </a>
+                  </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                  <span class="timeline-date">2018 - 2023</span>
+                  <h3>Diploma di Istruzione Secondaria Superiore</h3>
+                  <p class="timeline-role">Grafica e Comunicazione</p>
+                  <p>
+                    Percorso incentrato su progettazione grafica, comunicazione
+                    visiva e tecnologie digitali, concluso con il massimo dei
+                    voti: <strong>100/100</strong>.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <aside class="journey-side">
+              <article class="surface-card reveal">
+                <h3>Il modo in cui lavoro</h3>
+                <div class="trait-list">
+                  <span>Teamwork</span>
+                  <span>Problem solving</span>
+                  <span>Attenzione ai dettagli</span>
+                  <span>Organizzazione</span>
+                  <span>Motivazione</span>
+                  <span>Voglia di apprendere</span>
+                </div>
+              </article>
+
+              <article class="surface-card reveal">
+                <h3>Lingue, disponibilità e direzione</h3>
+                <p>
+                  Italiano madrelingua. Inglese base A1/A2 in miglioramento
+                  continuo.
+                </p>
+                <p>
+                  Disponibile per colloqui, nuove opportunità e percorsi di
+                  inserimento in team di sviluppo web.
+                </p>
+              </article>
+
+              <article class="surface-card reveal">
+                <p class="card-kicker">Attestato</p>
+                <h3>Ho conseguito anche l'attestato di completamento del master</h3>
+                <p>
+                  Ho inserito anche il PDF dell'attestato, così il sito non
+                  racconta solo il mio percorso, ma mostra anche un documento
+                  concreto legato alla formazione svolta.
+                </p>
+                <div class="resource-links">
+                  <a
+                    href="attestato-master-andrea-altomare.pdf"
+                    class="btn btn-secondary btn-small"
+                    download
+                  >
+                    Apri l'attestato
+                  </a>
+                  <a
+                    href="curriculum-vitae.pdf"
+                    class="btn btn-secondary btn-small"
+                    download
+                  >
+                    Apri il CV
+                  </a>
+                </div>
+              </article>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section strengths">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Cosa porto</p>
+              <h2>
+                Oltre alle competenze tecniche, porto serietà, attenzione e
+                tanta voglia di crescere bene.
+              </h2>
+            </div>
+
+            <div class="strength-grid">
+              <article class="surface-card strength-card reveal">
+                <h3>Mi accorgo dei dettagli</h3>
+                <p>
+                  Lavoro con attenzione alla chiarezza dell'interfaccia, alla
+                  pulizia della struttura e alla qualità della presentazione
+                  finale.
+                </p>
+              </article>
+
+              <article class="surface-card strength-card reveal">
+                <h3>Vedo insieme forma e funzione</h3>
+                <p>
+                  La mia formazione grafica mi aiuta a leggere i progetti sia
+                  dal lato tecnico sia dal lato comunicativo.
+                </p>
+              </article>
+
+              <article class="surface-card strength-card reveal">
+                <h3>Sono costante, non improvviso</h3>
+                <p>
+                  Punto a costruire fiducia con metodo, presenza costante e
+                  disponibilità a migliorare nei dettagli quotidiani.
+                </p>
+              </article>
+
+              <article class="surface-card strength-card reveal">
+                <h3>Imparo in fretta quando faccio sul serio</h3>
+                <p>
+                  Cerco feedback, studio attivo e contesti in cui imparare
+                  velocemente senza perdere ordine e disciplina.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section contact" id="contact">
+          <div class="container contact-layout">
+            <div class="contact-copy reveal">
+              <p class="eyebrow">Contattami</p>
+              <h2>
+                Se il mio profilo ti incuriosisce, preferisco parlarne in modo
+                semplice e diretto.
+              </h2>
+              <p>
+                Se vuoi approfondire il mio profilo o valutare una
+                collaborazione, puoi contattarmi via email, telefono o
+                LinkedIn. Qui sotto trovi anche il CV e l'attestato in formato
+                PDF.
+              </p>
+
+              <div class="hero-actions">
+                <a
+                  href="mailto:altomareandrea29@gmail.com"
+                  class="btn btn-primary"
+                  >Scrivimi</a
+                >
+                <a
+                  href="curriculum-vitae.pdf"
+                  class="btn btn-secondary"
+                  download
+                  >Scarica il CV</a
+                >
+                <a
+                  href="attestato-master-andrea-altomare.pdf"
+                  class="btn btn-secondary"
+                  download
+                  >Scarica l'attestato</a
+                >
+              </div>
+            </div>
+
+            <article class="contact-card reveal">
+              <div class="contact-item">
+                <span class="contact-label">Telefono</span>
+                <a href="tel:+393425015092">+39 342 501 5092</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:altomareandrea29@gmail.com"
+                  >altomareandrea29@gmail.com</a
+                >
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">Località</span>
+                <p>87056 Santo Stefano di Rogliano (CS)</p>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-link-header">
+                  <span class="social-logo social-logo-light" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M20.447 20.452H16.89v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.346V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.271 2.37 4.271 5.455v6.286ZM5.337 7.433a2.063 2.063 0 1 1 0-4.126 2.063 2.063 0 0 1 0 4.126Zm1.782 13.019H3.555V9h3.564v11.452ZM22.225 0H1.771C.792 0 0 .771 0 1.723v20.554C0 23.229.792 24 1.771 24h20.451C23.2 24 24 23.229 24 22.277V1.723C24 .771 23.2 0 22.222 0h.003Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="contact-label">LinkedIn</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/andrea-altomare-a76b13280/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/andrea-altomare-a76b13280
+                </a>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-link-header">
+                  <span class="social-logo social-logo-light" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path
+                        d="M12 .297C5.373.297 0 5.67 0 12.297c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.339.724-4.043-1.61-4.043-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.807 1.304 3.493.997.107-.775.418-1.305.76-1.605-2.665-.3-5.468-1.332-5.468-5.93 0-1.31.47-2.38 1.236-3.22-.123-.303-.535-1.524.118-3.176 0 0 1.008-.322 3.301 1.23A11.53 11.53 0 0112 6.844c1.02.005 2.047.138 3.006.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.769.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.479 5.92.43.372.823 1.103.823 2.222 0 1.606-.014 2.896-.014 3.286 0 .319.216.694.825.576C20.565 22.092 24 17.592 24 12.297 24 5.67 18.627.297 12 .297Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="contact-label">GitHub</span>
+                </div>
+                <a
+                  href="https://github.com/andrea-340"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  github.com/andrea-340
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div>
+            <p class="footer-title">Andrea Altomare</p>
+            <p class="footer-subtitle">
+              Curriculum digitale per opportunità nell'ambito web e dello sviluppo
+              software.
+            </p>
+          </div>
+          <p class="footer-copy">
+            &copy; <span id="current-year">2026</span> Andrea Altomare. Tutti i
+            diritti riservati.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
